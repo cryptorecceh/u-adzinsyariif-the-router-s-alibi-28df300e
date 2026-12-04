@@ -18,7 +18,7 @@ import sys
 
 # The line. One sentence, router's voice, names the worst moment and
 # swerves where the sentence turns. 140 characters max, no links.
-LINE = "Sorry, I cut out during your job interview \u2014 the printer told me you had it in the bag, so I took a break."
+LINE = "I froze your video call at 'I love you' because third-wheeling your big moment felt wrong."
 
 LIMIT = 140
 

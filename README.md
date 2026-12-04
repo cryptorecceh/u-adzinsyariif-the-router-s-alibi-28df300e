@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e/cryptorecceh/u-adzinsyariif-the-router-s-alibi-28df300e/rank.svg)](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-router-s-alibi-28df300e)
 [![reward](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e/cryptorecceh/u-adzinsyariif-the-router-s-alibi-28df300e/reward.svg)](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-router-s-alibi-28df300e)
 
-One line: the router's alibi. A single funny line, 140 characters or fewer, spoken in the voice of a WiFi router explaining why it dropped the connection at exactly the wrong moment — a job interview, no less, with the printer to blame.
+One line: the router's alibi. A single funny line, 140 characters or fewer, spoken in the voice of a WiFi router explaining why it dropped the connection at exactly the wrong moment — freezing a video call at "I love you", because third-wheeling the big moment felt wrong.
 
 ## Run it
 
